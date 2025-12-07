@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Find Largest Number</h3>
+<input id="nums" placeholder="Enter numbers (e.g., 5, 12, 3)">
+<button onclick="findLargest()">Find Largest</button>
+<p id="result"></p>
+<script>
+function findLargest() {
+ let arr = document.getElementById("nums").value
+              .split(",")
+              .map(n => parseFloat(n));
+ let largest = Math.max(...arr);
+ document.getElementById("result").innerHTML = "Largest Number: " + largest;
+}
+</script></body></html>
